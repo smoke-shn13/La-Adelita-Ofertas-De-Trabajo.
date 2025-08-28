@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <img src="img/logo.jpg" alt="Logo de la empresa" width="200" height="100">
+        <title Anuncio de trabajo></title>
+        <style>
+            
+         body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+           
+         }
+         .container {
+           background-color: rgb(26, 13, 207);
+            width: 80%;
+            margin: 40px auto;
+            padding:20px ;
+            border: 4px solid;
+            border-radius:10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+         }
+         .container2 {
+           background-color: #ffffff;
+           width: 80%;
+           margin: 40px auto;
+           padding:20px ;
+           border: 3px solid;
+           border-radius:10px;
+           box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+         .titulo {
+            font-size:24px ;
+            font-weight:bold ;
+            margin-bottom:10px ;
+         }
+         .descripcion {
+            font-size: 18px;
+            margin-bottom: 20px;
+         }
+         .requisitos {
+            font-size: 16px;
+            margin-bottom: 20px;
+         }
+         .boton {
+            background-color: #6ba9ce;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+         }
+         .boton :hover {
+            background-color: #3e618e;
+         }
+
+        </style>
+    </head>
+<body>
+    <div class="container">
+     <h1 class="titulo" style="color: #ffffff;">Anuncio De Trabajo</h1>
+     <p class="descripcion" style="color: #ffffff;">Estamos buscando un candidato para el puesto de Capitana de Restaurante, 
+        Mayora, Hostes y Lava loza. Si tienes experiencia en Restaurantes Mexicanos y 
+        estas dispuesto a unirte a nuestro equipo, ¡Esta es tu oportunidad!</p>
+        <h2 style="color: #ffffff;">Requisitos:</h2>
+        <ul class="requisitos" style="color: #ffffff;">
+            <li>Se ofrecen prestaciones de ley.</li>
+            <li>Preferiblemente que se ubiquen en la Alcaldia Tlalpan.</li>
+            <li>Sueldo en base a las aptitudes.</li>
+        </ul>
+
+        <div class="container2">
+            <h1 class="titulo">Capitan de Restaurante</h1>
+            <p class="descripcion">Estamos buscando un capitan de restaurante experimentado con la capacidad de 
+                liderar, motivar y dirigir a nuestro equipo de cocina.</p>
+            <h2>Requisitos</h2>
+            <ul class="requisitos">
+                <li>Experiencia en el manejo completo de un restaurante.</li>
+                <li>Edad de 40 a 50 años.</li>
+                <li>Disponibilidad de horario flexible.</li>
+                <li>Mujer</li>
+            </ul>
+            <button onclick="enviarCorreo()">Contactanos</button>
+            <script>
+                function enviarCorreo() {
+                    var correo = "carnesoropremium@hotmail.com";
+                    var asunto = "asunto del correo electronico";
+                    var cuerpo = "Tambien contactanos llamando al 55-5655-5712";
+
+                    window.location.href = "mailto:" + correo + "?subject=" + asunto + "&body=" + cuerpo;
+                }
+            </script>
+        </div>
+
+        <div class="container2">
+            <h1 class="titulo">Mayora</h1>
+            <p class="descripcion">Estamos buscando una mayora en la cocina con la capacidad de liderar y
+                 motivar a un equipo de trabajo en el area de cocina.</p>
+            <h2>Requisitos</h2>
+            <ul class="requisitos">
+                <li>Edad de 40 a 50 años.</li>
+                <li>Experiencia en la cocina mexicana.</li>
+                <li>Disponibilidad de horario de 7 horas.</li>
+            </ul>
+            <button onclick="enviarCorreo()">Contactanos</button>
+            <script>
+                function enviarCorreo() {
+                    var correo = "carnesoropremium@hotmail.com";
+                    var asunto = "asunto del correo electronico";
+                    var cuerpo = "Tambien contactanos llamando al 55-5655-5712";
+
+                    window.location.href = "mailto:" + correo + "?subject=" + asunto + "&body=" + cuerpo;
+                }
+            </script>
+        </div>
+        <div class="container2">
+            <h1 class="titulo">Hostes</h1>
+            <p class="descripcion">Estamos buscando hostes que proporcione atencion al cliente de manera cordial y
+                 eficiente asi como tener la habilidad para manejar multiples tareas y priorizarlas de manera efectiva.</p>
+            <h2>Requisitos</h2>
+            <ul class="requisitos">
+                <li>Disponibilidad de horario de 8 horas.</li>
+                <li>Edad de 25 a 40 años.</li>
+                <li>Habilidad de comunicacion clara y afectiva.</li>
+            </ul>
+            <button onclick="enviarCorreo()">Contactanos</button>
+            <script>
+                function enviarCorreo() {
+                    var correo = "carnesoropremium@hotmail.com";
+                    var asunto = "asunto del correo electronico";
+                    var cuerpo = "Tambien contactanos llamando al 55-5655-5712";
+
+                    window.location.href = "mailto:" + correo + "?subject=" + asunto + "&body=" + cuerpo;
+                }
+            </script>
+        </div>
+        <div class="container2">
+            <h1 class="titulo">Lava Loza</h1>
+            <p class="descripcion">Estamos buscando un Lava Loza con habilidad para seguir instrucciones y con toda la disposicion de aprender.</p>
+            <h2>Requisitos</h2>
+            <ul class="requisitos">
+                <li>Disponibilidad de horario de 6 a 7 horas.</li>
+                <li>Capacidad para estar de pie durante largos periodos de tiempo.</li>
+                <li>Capacidad para manejar utencilios de cocina.</li>
+            </ul>
+            <button onclick="enviarCorreo()">Contactanos</button>
+            <script>
+                function enviarCorreo() {
+                    var correo = "carnesoropremium@hotmail.com";
+                    var asunto = "asunto del correo electronico";
+                    var cuerpo = "Tambien contactanos llamando al 55-5655-5712";
+
+                    window.location.href = "mailto:" + correo + "?subject=" + asunto + "&body=" + cuerpo;
+                }
+            </script>
+        </div>
+        <legend style="color: rgb(160, 149, 177);">Smoke Shn</legend>
+    </div>
+
+</body>
+</html>
